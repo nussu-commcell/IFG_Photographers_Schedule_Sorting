@@ -1,6 +1,6 @@
 <!-- ez-banner:start -->
 <p align="center">
-  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="IFG_Photographers_Schedule_Sorting, by Edward Zhang" width="100%"></a>
+  <a href="https://nussu.net"><img src=".github/assets/banner.png" alt="IFG_Photographers_Schedule_Sorting, by NUSSU" width="100%"></a>
 </p>
 <!-- ez-banner:end -->
 
@@ -10,16 +10,15 @@
 ---
 
 <p align="center">
-  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, Creative Technologist" width="100%"></a>
+  <a href="https://nussu.net"><img src=".github/assets/footer.png" alt="NUSSU" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://edwardzehuazhang.com">Website</a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/EdwardZehuaZhang">GitHub</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.kelin.studio">Kelin Studio</a>
+  <a href="https://nussu.net">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/nussu-commcell">GitHub</a>
 </p>
 
 <p align="center">
-  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a>.</sub>
+  <sub>Built by <a href="https://nussu.net">NUSSU</a>.</sub>
 </p>
 <!-- ez-footer:end -->
